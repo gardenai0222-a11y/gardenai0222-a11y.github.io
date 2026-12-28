@@ -1,8 +1,21 @@
 // NOVERA 標案雷達即時資料庫 - 由即時爬蟲自動更新
 window.TENDERS_DATA = {
-  "updated_at": "2026-12-28 11:04",
+  "updated_at": "2026-12-28 21:32",
   "total": 648,
   "tenders": [
+    {
+      "id": "SP15633",
+      "name": "本院衛材集中採購(新品115-3-4)計23項(開口契約)",
+      "org": "高雄榮民總醫院",
+      "county": "高雄市",
+      "category": "work",
+      "budget": 58648398,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208025.xml"
+    },
     {
       "id": "116D120P008",
       "name": "採購鍍鋅鏈式鐵絲網1批（116）",
@@ -30,17 +43,17 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71207253.xml"
     },
     {
-      "id": "CP15149",
-      "name": "婦女醫學部勞務委外代檢計1項",
-      "org": "高雄榮民總醫院",
-      "county": "高雄市",
+      "id": "1160201",
+      "name": "116年東引遊客中心整修工程",
+      "org": "交通部觀光署馬祖國家風景區管理處",
+      "county": "全國",
       "category": "work",
-      "budget": 8280000,
-      "deadline": "詳見公告",
+      "budget": 49895000,
+      "deadline": "116/01/04",
       "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
+      "transmissions": "第 02 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71207202.xml"
+      "link": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzkxMjU"
     },
     {
       "id": "116FC00716554900520",
@@ -56,17 +69,43 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71206784.xml"
     },
     {
-      "id": "1160201",
-      "name": "116年東引遊客中心整修工程",
-      "org": "交通部觀光署馬祖國家風景區管理處",
-      "county": "全國",
+      "id": "CP15149",
+      "name": "婦女醫學部勞務委外代檢計1項",
+      "org": "高雄榮民總醫院",
+      "county": "高雄市",
       "category": "work",
-      "budget": 49895000,
+      "budget": 8280000,
       "deadline": "詳見公告",
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71207958.xml"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71207202.xml"
+    },
+    {
+      "id": "115D120P031",
+      "name": "國3蘭潭、大林隧道機房機電設備維護工作(116)",
+      "org": "交通部高速公路局南區養護工程分局",
+      "county": "南台灣",
+      "category": "work",
+      "budget": 13429926,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208093.xml"
+    },
+    {
+      "id": "wat115131",
+      "name": "後壁區菁寮排水護岸加高治理工程第二期",
+      "org": "臺南市政府水利局",
+      "county": "臺南市",
+      "category": "work",
+      "budget": 71743000,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208096.xml"
     },
     {
       "id": "cmps11503",
@@ -80,32 +119,6 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208048.xml"
-    },
-    {
-      "id": "SP15633",
-      "name": "本院衛材集中採購(新品115-3-4)計23項(開口契約)",
-      "org": "高雄榮民總醫院",
-      "county": "高雄市",
-      "category": "work",
-      "budget": 58648398,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208025.xml"
-    },
-    {
-      "id": "116FC00618161001010",
-      "name": "十軍團指揮所（含附屬設施）整建工程",
-      "org": "國防部陸軍司令部",
-      "county": "中央/陸軍",
-      "category": "work",
-      "budget": 17080427,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208059.xml"
     },
     {
       "id": "ZL-11412-2",
@@ -134,30 +147,30 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208083.xml"
     },
     {
-      "id": "115D120P031",
-      "name": "國3蘭潭、大林隧道機房機電設備維護工作(116)",
-      "org": "交通部高速公路局南區養護工程分局",
-      "county": "南台灣",
+      "id": "KS115G007",
+      "name": "115年本處及工作站資安環境監控設施更新採購案",
+      "org": "農業部農田水利署",
+      "county": "全國",
       "category": "work",
-      "budget": 13429926,
+      "budget": 4000000,
       "deadline": "詳見公告",
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208093.xml"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208107.xml"
     },
     {
-      "id": "4851570030",
-      "name": "69kV雲林~竹山線#20~#22改建工程",
-      "org": "台灣電力股份有限公司嘉南供電區營運處",
-      "county": "雲林縣",
+      "id": "116FC00618161001010",
+      "name": "十軍團指揮所（含附屬設施）整建工程",
+      "org": "國防部陸軍司令部",
+      "county": "中央/陸軍",
       "category": "work",
-      "budget": 7643000,
-      "deadline": "116/01/08",
+      "budget": 17080427,
+      "deadline": "詳見公告",
       "publish_date": "115/12/28",
-      "transmissions": "第 02 次",
+      "transmissions": "第 01 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzkzNTM"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208059.xml"
     },
     {
       "id": "KS115M033",
@@ -173,19 +186,6 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208109.xml"
     },
     {
-      "id": "wat115131",
-      "name": "後壁區菁寮排水護岸加高治理工程第二期",
-      "org": "臺南市政府水利局",
-      "county": "臺南市",
-      "category": "work",
-      "budget": 71743000,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208096.xml"
-    },
-    {
       "id": "C1151218",
       "name": "116年度潭子底排水水防道路整修及典寶溪排水清疏工程",
       "org": "高雄市政府水利局",
@@ -199,17 +199,17 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208117.xml"
     },
     {
-      "id": "KS115G007",
-      "name": "115年本處及工作站資安環境監控設施更新採購案",
-      "org": "農業部農田水利署",
-      "county": "全國",
+      "id": "4851570030",
+      "name": "69kV雲林~竹山線#20~#22改建工程",
+      "org": "台灣電力股份有限公司嘉南供電區營運處",
+      "county": "雲林縣",
       "category": "work",
-      "budget": 4000000,
+      "budget": 7643000,
       "deadline": "詳見公告",
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208107.xml"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208100.xml"
     },
     {
       "id": "115122801",
@@ -225,17 +225,17 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208129.xml"
     },
     {
-      "id": "TC11517",
-      "name": "114年公立國民中小學老舊廁所整修工程計畫",
-      "org": "桃園市立自強國民中學",
-      "county": "桃園市",
+      "id": "115010",
+      "name": "115年度橋頭國中岡山環保公園棒球場整建工程",
+      "org": "高雄市立橋頭國民中學",
+      "county": "高雄市",
       "category": "work",
-      "budget": 3132197,
+      "budget": 7199979,
       "deadline": "詳見公告",
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208134.xml"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208138.xml"
     },
     {
       "id": "11512101",
@@ -251,30 +251,17 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208139.xml"
     },
     {
-      "id": "MLPS1151210",
-      "name": "115年度明利國小停車場整修工程",
-      "org": "花蓮縣萬榮鄉明利國民小學",
-      "county": "花蓮縣",
+      "id": "TC11517",
+      "name": "114年公立國民中小學老舊廁所整修工程計畫",
+      "org": "桃園市立自強國民中學",
+      "county": "桃園市",
       "category": "work",
-      "budget": 1862228,
+      "budget": 3132197,
       "deadline": "詳見公告",
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208149.xml"
-    },
-    {
-      "id": "115010",
-      "name": "115年度橋頭國中岡山環保公園棒球場整建工程",
-      "org": "高雄市立橋頭國民中學",
-      "county": "高雄市",
-      "category": "work",
-      "budget": 7199979,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208138.xml"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208134.xml"
     },
     {
       "id": "HJHS-11511-01",
@@ -316,6 +303,19 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208143.xml"
     },
     {
+      "id": "MLPS1151210",
+      "name": "115年度明利國小停車場整修工程",
+      "org": "花蓮縣萬榮鄉明利國民小學",
+      "county": "花蓮縣",
+      "category": "work",
+      "budget": 1862228,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208149.xml"
+    },
+    {
       "id": "SP1150023",
       "name": "臺灣櫻花鉤吻鮭生態體驗教室整建工程",
       "org": "內政部國家公園署雪霸國家公園管理處",
@@ -327,19 +327,6 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208147.xml"
-    },
-    {
-      "id": "115FA01617635100180",
-      "name": "高山頂實距離 (175公尺 ) 靶場整修工程 ( 含自動化靶機建置 )",
-      "org": "國防部陸軍司令部",
-      "county": "中央/陸軍",
-      "category": "work",
-      "budget": 38800417,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208158.xml"
     },
     {
       "id": "6561551047",
@@ -355,17 +342,17 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208161.xml"
     },
     {
-      "id": "115-6671143029000320",
-      "name": "安管中心修繕工程",
-      "org": "國防部空軍司令部",
-      "county": "中央/空軍",
+      "id": "DJ1151201",
+      "name": "花蓮縣大進國小新建無障礙電梯工程",
+      "org": "花蓮縣光復鄉大進國民小學",
+      "county": "花蓮縣",
       "category": "work",
-      "budget": 34570330,
+      "budget": 3495139,
       "deadline": "詳見公告",
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208163.xml"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208165.xml"
     },
     {
       "id": "11512241",
@@ -381,19 +368,6 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208175.xml"
     },
     {
-      "id": "DJ1151201",
-      "name": "花蓮縣大進國小新建無障礙電梯工程",
-      "org": "花蓮縣光復鄉大進國民小學",
-      "county": "花蓮縣",
-      "category": "work",
-      "budget": 3495139,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208165.xml"
-    },
-    {
       "id": "CW-11150061",
       "name": "116年度土資場整理及坑洞回填整理工程(開口契約)",
       "org": "澎湖縣政府",
@@ -407,30 +381,30 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208179.xml"
     },
     {
-      "id": "115112601",
-      "name": "北門區雙春里渡子頭段586護岸改善工程",
-      "org": "臺南市北門區公所",
-      "county": "臺南市",
+      "id": "115FA01617635100180",
+      "name": "高山頂實距離 (175公尺 ) 靶場整修工程 ( 含自動化靶機建置 )",
+      "org": "國防部陸軍司令部",
+      "county": "中央/陸軍",
       "category": "work",
-      "budget": 2372350,
+      "budget": 38800417,
       "deadline": "詳見公告",
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208180.xml"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208158.xml"
     },
     {
-      "id": "115112602",
-      "name": "北門區蚵寮、保吉聯合活動中心二期增建工程",
-      "org": "臺南市北門區公所",
-      "county": "臺南市",
+      "id": "115-6671143029000320",
+      "name": "安管中心修繕工程",
+      "org": "國防部空軍司令部",
+      "county": "中央/空軍",
       "category": "work",
-      "budget": 5376578,
-      "deadline": "詳見公告",
+      "budget": 34570330,
+      "deadline": "116/01/05",
       "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
+      "transmissions": "第 06 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208182.xml"
+      "link": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0Mzk0NTc"
     },
     {
       "id": "1155036635",
@@ -472,6 +446,19 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208192.xml"
     },
     {
+      "id": "115112601",
+      "name": "北門區雙春里渡子頭段586護岸改善工程",
+      "org": "臺南市北門區公所",
+      "county": "臺南市",
+      "category": "work",
+      "budget": 2372350,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208180.xml"
+    },
+    {
       "id": "115024",
       "name": "臺中市豐原區116年度中小排、雨水下水道及各級排水路(不含道路側溝)等改善維護工程(開口契約)",
       "org": "臺中市豐原區公所",
@@ -483,6 +470,19 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208198.xml"
+    },
+    {
+      "id": "115112602",
+      "name": "北門區蚵寮、保吉聯合活動中心二期增建工程",
+      "org": "臺南市北門區公所",
+      "county": "臺南市",
+      "category": "work",
+      "budget": 5376578,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208182.xml"
     },
     {
       "id": "1160504001A",
@@ -537,6 +537,32 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208204.xml"
     },
     {
+      "id": "116PE516016854503100",
+      "name": "一類補給庫房整修工程",
+      "org": "國防部海軍司令部",
+      "county": "中央/海軍",
+      "category": "work",
+      "budget": 4500000,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208236.xml"
+    },
+    {
+      "id": "11511301993",
+      "name": "116年臺中市違建、妨礙公安案件及搶救災害等拆除工程",
+      "org": "臺中市政府都市發展局",
+      "county": "臺中市",
+      "category": "work",
+      "budget": 9280000,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208238.xml"
+    },
+    {
       "id": "115-ADE-53-3-002-97",
       "name": "西興村第八鄰護坡二期工程",
       "org": "農業部農村發展及水土保持署南投分署",
@@ -574,32 +600,6 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208237.xml"
-    },
-    {
-      "id": "116PE516016854503100",
-      "name": "一類補給庫房整修工程",
-      "org": "國防部海軍司令部",
-      "county": "中央/海軍",
-      "category": "work",
-      "budget": 4500000,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208236.xml"
-    },
-    {
-      "id": "11511301993",
-      "name": "116年臺中市違建、妨礙公安案件及搶救災害等拆除工程",
-      "org": "臺中市政府都市發展局",
-      "county": "臺中市",
-      "category": "work",
-      "budget": 9280000,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208238.xml"
     },
     {
       "id": "115RA-02-005-97",
@@ -667,19 +667,6 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208261.xml"
     },
     {
-      "id": "116-13",
-      "name": "116年度租賃公務車輛",
-      "org": "屏東縣政府衛生局",
-      "county": "屏東縣",
-      "category": "work",
-      "budget": 1330000,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208262.xml"
-    },
-    {
       "id": "116-W-05-03-0-000-00-7",
       "name": "116年度轄管河川及排水區域漂流物(含廢棄物)清理計畫(開口契約)",
       "org": "經濟部水利署第五河川分署",
@@ -691,6 +678,19 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208263.xml"
+    },
+    {
+      "id": "116-13",
+      "name": "116年度租賃公務車輛",
+      "org": "屏東縣政府衛生局",
+      "county": "屏東縣",
+      "category": "work",
+      "budget": 1330000,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208262.xml"
     },
     {
       "id": "115-58",
@@ -719,19 +719,6 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208274.xml"
     },
     {
-      "id": "YL116512B001",
-      "name": "116年度北港分處轄內灌排水路搶險搶修及修復開口契約",
-      "org": "農業部農田水利署",
-      "county": "全國",
-      "category": "work",
-      "budget": 6000000,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208277.xml"
-    },
-    {
       "id": "116-201",
       "name": "116年度3套雙射源行李X光檢查儀(孔道75cmⅩ55cm)及後續維修保養",
       "org": "財政部關務署高雄關",
@@ -743,6 +730,19 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208275.xml"
+    },
+    {
+      "id": "YL116512B001",
+      "name": "116年度北港分處轄內灌排水路搶險搶修及修復開口契約",
+      "org": "農業部農田水利署",
+      "county": "全國",
+      "category": "work",
+      "budget": 6000000,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208277.xml"
     },
     {
       "id": "NT115C-1224-01",
@@ -771,17 +771,17 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208305.xml"
     },
     {
-      "id": "PTVGH-RP15926",
-      "name": "高階彩色心臟超音波1臺租賃（開口契約）",
-      "org": "屏東榮民總醫院",
-      "county": "屏東縣",
+      "id": "SP15547",
+      "name": "微生物科用試劑35項(開口契約) (本次招標15項)",
+      "org": "高雄榮民總醫院",
+      "county": "高雄市",
       "category": "work",
-      "budget": 4400000,
-      "deadline": "116/01/07",
+      "budget": 63846288,
+      "deadline": "詳見公告",
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0Mzk3MzE"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208310.xml"
     },
     {
       "id": "115-47",
@@ -797,19 +797,6 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208313.xml"
     },
     {
-      "id": "SP15547",
-      "name": "微生物科用試劑35項(開口契約) (本次招標15項)",
-      "org": "高雄榮民總醫院",
-      "county": "高雄市",
-      "category": "work",
-      "budget": 63846288,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208310.xml"
-    },
-    {
       "id": "ckee11503",
       "name": "中科國小排水設施改善工程",
       "org": "臺中市東勢區中科國民小學",
@@ -821,6 +808,32 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208322.xml"
+    },
+    {
+      "id": "PTVGH-RP15926",
+      "name": "高階彩色心臟超音波1臺租賃（開口契約）",
+      "org": "屏東榮民總醫院",
+      "county": "屏東縣",
+      "category": "work",
+      "budget": 4400000,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208327.xml"
+    },
+    {
+      "id": "11505A013",
+      "name": "115-滿州鄉萬得路14-4號及16-1號旁排水溝及擋土牆改善工程",
+      "org": "屏東縣滿州鄉公所",
+      "county": "屏東縣",
+      "category": "work",
+      "budget": 2652174,
+      "deadline": "116/01/11",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0Mzk3NDk"
     },
     {
       "id": "n1160125",
@@ -875,19 +888,6 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208331.xml"
     },
     {
-      "id": "11505A013",
-      "name": "115-滿州鄉萬得路14-4號及16-1號旁排水溝及擋土牆改善工程",
-      "org": "屏東縣滿州鄉公所",
-      "county": "屏東縣",
-      "category": "work",
-      "budget": 2652174,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208333.xml"
-    },
-    {
       "id": "n1160126",
       "name": "大安溪內灣河段(斷面48至50)疏濬工程兼供土石採售分離作業(檢測標)(開口合約)",
       "org": "經濟部水利署第三河川分署",
@@ -940,19 +940,6 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208344.xml"
     },
     {
-      "id": "115091",
-      "name": "116年度苗栗縣泰安鄉清安、大興村防災重機械待命及災害搶通修處理工程",
-      "org": "苗栗縣泰安鄉公所",
-      "county": "全國",
-      "category": "work",
-      "budget": 1200000,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208346.xml"
-    },
-    {
       "id": "115085",
       "name": "116年度苗栗縣泰安鄉象鼻、士林村防災重機械待命及災害搶通修處理工程",
       "org": "苗栗縣泰安鄉公所",
@@ -964,6 +951,19 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208349.xml"
+    },
+    {
+      "id": "115091",
+      "name": "116年度苗栗縣泰安鄉清安、大興村防災重機械待命及災害搶通修處理工程",
+      "org": "苗栗縣泰安鄉公所",
+      "county": "全國",
+      "category": "work",
+      "budget": 1200000,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208346.xml"
     },
     {
       "id": "115-174-232-131",
@@ -979,17 +979,17 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208352.xml"
     },
     {
-      "id": "WR-116-0315-0003C",
-      "name": "竹科四期-竹南基地送水管(後龍至造橋段)路面改善工程",
-      "org": "台灣自來水股份有限公司北區工程處",
+      "id": "TTM-BZ-115-AP02",
+      "name": "⾙⾥斯農產加工創新育成中心改建工程",
+      "org": "財團法人國際合作發展基金會",
       "county": "全國",
       "category": "work",
-      "budget": 15796200,
+      "budget": 0,
       "deadline": "詳見公告",
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208353.xml"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208363.xml"
     },
     {
       "id": "115068",
@@ -1005,17 +1005,17 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208357.xml"
     },
     {
-      "id": "TTM-BZ-115-AP02",
-      "name": "⾙⾥斯農產加工創新育成中心改建工程",
-      "org": "財團法人國際合作發展基金會",
-      "county": "全國",
+      "id": "13031151125",
+      "name": "屏東縣東港鎮2-2道路拓建工程",
+      "org": "屏東縣東港鎮公所",
+      "county": "屏東縣",
       "category": "work",
-      "budget": 0,
+      "budget": 36752000,
       "deadline": "詳見公告",
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208363.xml"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208366.xml"
     },
     {
       "id": "1150301111",
@@ -1044,30 +1044,17 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208369.xml"
     },
     {
-      "id": "13031151125",
-      "name": "屏東縣東港鎮2-2道路拓建工程",
-      "org": "屏東縣東港鎮公所",
-      "county": "屏東縣",
-      "category": "work",
-      "budget": 36752000,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208366.xml"
-    },
-    {
-      "id": "N115220330223",
-      "name": "116年度金門各地公車候車亭及站牌等相關行車資訊設計編輯印製及更換(開口契約)",
-      "org": "金門縣採購招標所",
+      "id": "WR-116-0315-0003C",
+      "name": "竹科四期-竹南基地送水管(後龍至造橋段)路面改善工程",
+      "org": "台灣自來水股份有限公司北區工程處",
       "county": "全國",
-      "category": "design",
-      "budget": 4200000,
+      "category": "work",
+      "budget": 15796200,
       "deadline": "詳見公告",
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208370.xml"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208353.xml"
     },
     {
       "id": "11579",
@@ -1083,32 +1070,6 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208376.xml"
     },
     {
-      "id": "A115034",
-      "name": "內門郵局局屋防水整修工程",
-      "org": "中華郵政股份有限公司高雄郵局",
-      "county": "高雄市",
-      "category": "work",
-      "budget": 1600000,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208378.xml"
-    },
-    {
-      "id": "WR-115-0201-0086",
-      "name": "龜山區合家歡加壓站遷移工程",
-      "org": "台灣自來水股份有限公司第二區管理處",
-      "county": "全國",
-      "category": "work",
-      "budget": 5793475,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208382.xml"
-    },
-    {
       "id": "B1151152",
       "name": "鳳山區五甲一路雨水下水道災修復建工程（115年6月豪雨）",
       "org": "高雄市政府水利局",
@@ -1120,6 +1081,19 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208372.xml"
+    },
+    {
+      "id": "A115034",
+      "name": "內門郵局局屋防水整修工程",
+      "org": "中華郵政股份有限公司高雄郵局",
+      "county": "高雄市",
+      "category": "work",
+      "budget": 1600000,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208378.xml"
     },
     {
       "id": "115069",
@@ -1135,17 +1109,30 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208392.xml"
     },
     {
-      "id": "115067",
-      "name": "福興鄉立幼兒園(主園)廁所整修工程",
-      "org": "彰化縣福興鄉公所",
-      "county": "彰化縣",
+      "id": "WR-115-0201-0086",
+      "name": "龜山區合家歡加壓站遷移工程",
+      "org": "台灣自來水股份有限公司第二區管理處",
+      "county": "全國",
       "category": "work",
-      "budget": 5408254,
+      "budget": 5793475,
       "deadline": "詳見公告",
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208393.xml"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208382.xml"
+    },
+    {
+      "id": "N115220330223",
+      "name": "116年度金門各地公車候車亭及站牌等相關行車資訊設計編輯印製及更換(開口契約)",
+      "org": "金門縣採購招標所",
+      "county": "全國",
+      "category": "design",
+      "budget": 4200000,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208370.xml"
     },
     {
       "id": "DC-116-0706-0001",
@@ -1159,6 +1146,19 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208404.xml"
+    },
+    {
+      "id": "115067",
+      "name": "福興鄉立幼兒園(主園)廁所整修工程",
+      "org": "彰化縣福興鄉公所",
+      "county": "彰化縣",
+      "category": "work",
+      "budget": 5408254,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208393.xml"
     },
     {
       "id": "115151110580",
@@ -1226,19 +1226,6 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208423.xml"
     },
     {
-      "id": "115007",
-      "name": "高樹搶鮮沿山風土共好穀倉統包工程",
-      "org": "高樹鄉農會",
-      "county": "全國",
-      "category": "work",
-      "budget": 10900000,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208429.xml"
-    },
-    {
       "id": "1151A30023",
       "name": "雲林縣轄內污水處理設施修繕及節能延壽工程",
       "org": "雲林縣政府",
@@ -1250,19 +1237,6 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208441.xml"
-    },
-    {
-      "id": "11606CA020",
-      "name": "116年度仁武區等4區公園設施維護等改善及緊急搶修工程(開口契約)",
-      "org": "高雄市政府工務局公園處",
-      "county": "高雄市",
-      "category": "work",
-      "budget": 9000000,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208451.xml"
     },
     {
       "id": "H115R09",
@@ -1278,6 +1252,19 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208448.xml"
     },
     {
+      "id": "11606CA020",
+      "name": "116年度仁武區等4區公園設施維護等改善及緊急搶修工程(開口契約)",
+      "org": "高雄市政府工務局公園處",
+      "county": "高雄市",
+      "category": "work",
+      "budget": 9000000,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208451.xml"
+    },
+    {
       "id": "1167306102",
       "name": "台糖公司高雄區處農場課116年度吊雞林、白埔、鳳南及仁梓農場林木撫育勞務工作採購",
       "org": "臺灣糖業股份有限公司高雄區處",
@@ -1289,6 +1276,19 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208455.xml"
+    },
+    {
+      "id": "115007",
+      "name": "高樹搶鮮沿山風土共好穀倉統包工程",
+      "org": "高樹鄉農會",
+      "county": "全國",
+      "category": "work",
+      "budget": 10900000,
+      "deadline": "116/01/11",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0Mzk4ODk"
     },
     {
       "id": "1167306101",
@@ -1343,19 +1343,6 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208478.xml"
     },
     {
-      "id": "cges1160113",
-      "name": "辰星樓風雨走廊新建工程",
-      "org": "宜蘭縣羅東鎮成功國民小學",
-      "county": "宜蘭縣",
-      "category": "work",
-      "budget": 5217605,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208466.xml"
-    },
-    {
       "id": "KMSH15225",
       "name": "心臟節律器衛材12項(開口契約)",
       "org": "高雄市立民生醫院",
@@ -1367,6 +1354,19 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208488.xml"
+    },
+    {
+      "id": "116017a",
+      "name": "116年度苗栗縣路平專案(頭份市)",
+      "org": "苗栗縣政府",
+      "county": "全國",
+      "category": "work",
+      "budget": 6916000,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208486.xml"
     },
     {
       "id": "115-ADE-29-4-004-97",
@@ -1395,17 +1395,30 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208491.xml"
     },
     {
-      "id": "tces11521",
-      "name": "114-116年度老舊廁所整修工程-臺中國小信義樓西側廁所整修工程",
-      "org": "臺中市東區臺中國民小學",
-      "county": "臺中市",
+      "id": "11606CA022",
+      "name": "116年度林園區等2區公園設施維護等改善及緊急搶修工程(開口契約)",
+      "org": "高雄市政府工務局公園處",
+      "county": "高雄市",
       "category": "work",
-      "budget": 4078807,
-      "deadline": "116/01/07",
+      "budget": 9000000,
+      "deadline": "詳見公告",
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0NDAwMDE"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208492.xml"
+    },
+    {
+      "id": "cges1160113",
+      "name": "辰星樓風雨走廊新建工程",
+      "org": "宜蘭縣羅東鎮成功國民小學",
+      "county": "宜蘭縣",
+      "category": "work",
+      "budget": 5217605,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208466.xml"
     },
     {
       "id": "TC116001",
@@ -1421,43 +1434,17 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208496.xml"
     },
     {
-      "id": "116017a",
-      "name": "116年度苗栗縣路平專案(頭份市)",
-      "org": "苗栗縣政府",
-      "county": "全國",
+      "id": "tces11521",
+      "name": "114-116年度老舊廁所整修工程-臺中國小信義樓西側廁所整修工程",
+      "org": "臺中市東區臺中國民小學",
+      "county": "臺中市",
       "category": "work",
-      "budget": 6916000,
+      "budget": 4078807,
       "deadline": "詳見公告",
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208486.xml"
-    },
-    {
-      "id": "11606CA022",
-      "name": "116年度林園區等2區公園設施維護等改善及緊急搶修工程(開口契約)",
-      "org": "高雄市政府工務局公園處",
-      "county": "高雄市",
-      "category": "work",
-      "budget": 9000000,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208492.xml"
-    },
-    {
-      "id": "LP16091",
-      "name": "口內光學掃描機1組",
-      "org": "高雄榮民總醫院",
-      "county": "高雄市",
-      "category": "work",
-      "budget": 1595000,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208506.xml"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208499.xml"
     },
     {
       "id": "116008G",
@@ -1473,43 +1460,17 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208505.xml"
     },
     {
-      "id": "116-087-006-331",
-      "name": "116年度區段徵收及市地重劃區土地定期環境整理",
-      "org": "彰化縣政府",
-      "county": "彰化縣",
+      "id": "LP16091",
+      "name": "口內光學掃描機1組",
+      "org": "高雄榮民總醫院",
+      "county": "高雄市",
       "category": "work",
-      "budget": 2100222,
+      "budget": 1595000,
       "deadline": "詳見公告",
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208510.xml"
-    },
-    {
-      "id": "SJ11512A",
-      "name": "116年全國運動會競賽場地(事務性用品)租賃及行動網路設備採購",
-      "org": "屏東縣萬丹鄉新庄國民小學",
-      "county": "屏東縣",
-      "category": "work",
-      "budget": 18520000,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208515.xml"
-    },
-    {
-      "id": "MB115112701",
-      "name": "國立臺灣大學進修推廣學院推廣教育大樓拆除工程",
-      "org": "國立臺灣大學",
-      "county": "全國",
-      "category": "work",
-      "budget": 15066743,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208528.xml"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208506.xml"
     },
     {
       "id": "ENG-1150100",
@@ -1525,17 +1486,43 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208511.xml"
     },
     {
-      "id": "116EH66106054900121",
-      "name": "電腦教室建置所需防水工程暨內部裝修工程",
-      "org": "空軍軍官學校",
-      "county": "中央/空軍",
+      "id": "116-087-006-331",
+      "name": "116年度區段徵收及市地重劃區土地定期環境整理",
+      "org": "彰化縣政府",
+      "county": "彰化縣",
       "category": "work",
-      "budget": 6544000,
+      "budget": 2100222,
       "deadline": "詳見公告",
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208535.xml"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208510.xml"
+    },
+    {
+      "id": "MB115112701",
+      "name": "國立臺灣大學進修推廣學院推廣教育大樓拆除工程",
+      "org": "國立臺灣大學",
+      "county": "全國",
+      "category": "work",
+      "budget": 15066743,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208528.xml"
+    },
+    {
+      "id": "SJ11512A",
+      "name": "116年全國運動會競賽場地(事務性用品)租賃及行動網路設備採購",
+      "org": "屏東縣萬丹鄉新庄國民小學",
+      "county": "屏東縣",
+      "category": "work",
+      "budget": 18520000,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208515.xml"
     },
     {
       "id": "TC115A014",
@@ -1549,6 +1536,19 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208533.xml"
+    },
+    {
+      "id": "116EH66106054900121",
+      "name": "電腦教室建置所需防水工程暨內部裝修工程",
+      "org": "空軍軍官學校",
+      "county": "中央/空軍",
+      "category": "work",
+      "budget": 6544000,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208535.xml"
     },
     {
       "id": "11606CA027",
@@ -1575,19 +1575,6 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208545.xml"
-    },
-    {
-      "id": "115122101",
-      "name": "五股區孝恩納骨塔電梯設備汰換改善工程",
-      "org": "新北市五股區公所",
-      "county": "新北市",
-      "category": "work",
-      "budget": 3356700,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208542.xml"
     },
     {
       "id": "116016a",
@@ -1629,6 +1616,19 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208567.xml"
     },
     {
+      "id": "115122101",
+      "name": "五股區孝恩納骨塔電梯設備汰換改善工程",
+      "org": "新北市五股區公所",
+      "county": "新北市",
+      "category": "work",
+      "budget": 3356700,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208542.xml"
+    },
+    {
       "id": "TLP115551802-K2-745520",
       "name": "台糖公司高雄分公司「115年度嘉義嘉保停車場委託廠商建置/營運勞務採購」",
       "org": "臺灣糖業股份有限公司高雄分公司",
@@ -1640,32 +1640,6 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208569.xml"
-    },
-    {
-      "id": "116D120P007",
-      "name": "採購2輛真空掃路車(116)",
-      "org": "交通部高速公路局南區養護工程分局",
-      "county": "南台灣",
-      "category": "work",
-      "budget": 13800000,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208591.xml"
-    },
-    {
-      "id": "1151B20056",
-      "name": "水林鄉雲151線排水溝增設工程",
-      "org": "雲林縣政府",
-      "county": "雲林縣",
-      "category": "work",
-      "budget": 2934800,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208583.xml"
     },
     {
       "id": "CS1151203P",
@@ -1681,6 +1655,32 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208573.xml"
     },
     {
+      "id": "1151B20056",
+      "name": "水林鄉雲151線排水溝增設工程",
+      "org": "雲林縣政府",
+      "county": "雲林縣",
+      "category": "work",
+      "budget": 2934800,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208583.xml"
+    },
+    {
+      "id": "116D120P007",
+      "name": "採購2輛真空掃路車(116)",
+      "org": "交通部高速公路局南區養護工程分局",
+      "county": "南台灣",
+      "category": "work",
+      "budget": 13800000,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208591.xml"
+    },
+    {
       "id": "A11501RT",
       "name": "勤學樓三樓室內修繕工程",
       "org": "雲林縣立北港國民中學",
@@ -1692,19 +1692,6 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208597.xml"
-    },
-    {
-      "id": "CH1153043",
-      "name": "116年度埔鹽工作站渠道清淤及雜物清除工作(開口契約)",
-      "org": "農業部農田水利署",
-      "county": "全國",
-      "category": "work",
-      "budget": 1800000,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208601.xml"
     },
     {
       "id": "A16A00132",
@@ -1720,17 +1707,30 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208611.xml"
     },
     {
-      "id": "CH1153044",
-      "name": "116年度社頭工作站渠道清淤及雜物清除工作(開口契約)",
+      "id": "CH1153043",
+      "name": "116年度埔鹽工作站渠道清淤及雜物清除工作(開口契約)",
       "org": "農業部農田水利署",
       "county": "全國",
       "category": "work",
-      "budget": 4800000,
+      "budget": 1800000,
+      "deadline": "116/01/08",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0NDAxNTY"
+    },
+    {
+      "id": "115C010P099",
+      "name": "116年斗南段轄區隔音牆暨塗裝維護工程",
+      "org": "交通部高速公路局中區養護工程分局",
+      "county": "全國",
+      "category": "work",
+      "budget": 15505654,
       "deadline": "詳見公告",
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208616.xml"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208612.xml"
     },
     {
       "id": "JK16010P002",
@@ -1746,17 +1746,17 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208615.xml"
     },
     {
-      "id": "115C010P099",
-      "name": "116年斗南段轄區隔音牆暨塗裝維護工程",
-      "org": "交通部高速公路局中區養護工程分局",
+      "id": "CH1153044",
+      "name": "116年度社頭工作站渠道清淤及雜物清除工作(開口契約)",
+      "org": "農業部農田水利署",
       "county": "全國",
       "category": "work",
-      "budget": 15505654,
+      "budget": 4800000,
       "deadline": "詳見公告",
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208612.xml"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208616.xml"
     },
     {
       "id": "CH1153045",
@@ -1785,6 +1785,19 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208638.xml"
     },
     {
+      "id": "1160106B",
+      "name": "泰山區116年度道路路面養護及改善工程",
+      "org": "新北市政府採購處",
+      "county": "新北市",
+      "category": "work",
+      "budget": 28174115,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208641.xml"
+    },
+    {
       "id": "11512243934",
       "name": "臺中市南區細停一停車場闢建工程",
       "org": "臺中市政府交通局",
@@ -1809,19 +1822,6 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208646.xml"
-    },
-    {
-      "id": "1160106B",
-      "name": "泰山區116年度道路路面養護及改善工程",
-      "org": "新北市政府採購處",
-      "county": "新北市",
-      "category": "work",
-      "budget": 28174115,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208641.xml"
     },
     {
       "id": "CH1153046",
@@ -1876,6 +1876,19 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208659.xml"
     },
     {
+      "id": "115213c",
+      "name": "獅潭鄉豐林村8鄰34號宅側邊坡崩坍災害復建工程",
+      "org": "苗栗縣政府",
+      "county": "全國",
+      "category": "work",
+      "budget": 2796000,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208663.xml"
+    },
+    {
       "id": "1151211",
       "name": "(115)萬金村萬和路側溝與路面、萬德路22號旁排水溝及硫黃村巷道改善工程",
       "org": "屏東縣萬巒鄉公所",
@@ -1900,19 +1913,6 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208666.xml"
-    },
-    {
-      "id": "115213c",
-      "name": "獅潭鄉豐林村8鄰34號宅側邊坡崩坍災害復建工程",
-      "org": "苗栗縣政府",
-      "county": "全國",
-      "category": "work",
-      "budget": 2796000,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208663.xml"
     },
     {
       "id": "115307910596",
@@ -1941,19 +1941,6 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208681.xml"
     },
     {
-      "id": "11502015",
-      "name": "中壢分館新創空間統包工程",
-      "org": "桃園市立圖書館",
-      "county": "桃園市",
-      "category": "work",
-      "budget": 187048291,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208691.xml"
-    },
-    {
       "id": "115AGR100",
       "name": "臺南市太康有機農業專區基礎環境改善工程委託監造",
       "org": "臺南市政府農業局",
@@ -1967,17 +1954,17 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208684.xml"
     },
     {
-      "id": "EL115083",
-      "name": "二林鎮西斗里再發路166號前道路改善工程",
-      "org": "彰化縣二林鎮公所",
-      "county": "彰化縣",
+      "id": "11502015",
+      "name": "中壢分館新創空間統包工程",
+      "org": "桃園市立圖書館",
+      "county": "桃園市",
       "category": "work",
-      "budget": 1642955,
+      "budget": 187048291,
       "deadline": "詳見公告",
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208687.xml"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208691.xml"
     },
     {
       "id": "wat115174",
@@ -2019,6 +2006,19 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208714.xml"
     },
     {
+      "id": "EL115083",
+      "name": "二林鎮西斗里再發路166號前道路改善工程",
+      "org": "彰化縣二林鎮公所",
+      "county": "彰化縣",
+      "category": "work",
+      "budget": 1642955,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208687.xml"
+    },
+    {
       "id": "115216c",
       "name": "三義鄉苗52-2線1K+800段道路復建工程",
       "org": "苗栗縣政府",
@@ -2042,20 +2042,7 @@ window.TENDERS_DATA = {
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=NAI-1-71382560.xml"
-    },
-    {
-      "id": "115AGR098",
-      "name": "115年0625豪雨新化區礁坑里中興6右5農路處災後復建工程",
-      "org": "臺南市政府農業局",
-      "county": "臺南市",
-      "category": "work",
-      "budget": 6300000,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208733.xml"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208731.xml"
     },
     {
       "id": "ylvs115-12-01",
@@ -2097,19 +2084,6 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208748.xml"
     },
     {
-      "id": "1021570020",
-      "name": "116年甲工區人手孔蓋升降及周邊加固工作",
-      "org": "台灣電力股份有限公司台北市區營業處",
-      "county": "臺北市",
-      "category": "work",
-      "budget": 19915699,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標更正",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71189762.xml"
-    },
-    {
       "id": "A-115-02-115015",
       "name": "圖書館廁所整修工程",
       "org": "國立臺灣科技大學",
@@ -2121,6 +2095,32 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標更正",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71189164.xml"
+    },
+    {
+      "id": "115AGR098",
+      "name": "115年0625豪雨新化區礁坑里中興6右5農路處災後復建工程",
+      "org": "臺南市政府農業局",
+      "county": "臺南市",
+      "category": "work",
+      "budget": 6300000,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208733.xml"
+    },
+    {
+      "id": "1021570020",
+      "name": "116年甲工區人手孔蓋升降及周邊加固工作",
+      "org": "台灣電力股份有限公司台北市區營業處",
+      "county": "臺北市",
+      "category": "work",
+      "budget": 19915699,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標更正",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71189762.xml"
     },
     {
       "id": "115AA050-1",
@@ -2136,19 +2136,6 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71196340.xml"
     },
     {
-      "id": "115-ADE-51-6-001",
-      "name": "吳江村20鄰野溪治理工程",
-      "org": "農業部農村發展及水土保持署花蓮分署",
-      "county": "花蓮縣",
-      "category": "work",
-      "budget": 4688000,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標更正",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71198294.xml"
-    },
-    {
       "id": "1151203-J1",
       "name": "116年度桃園市(第一區/二區/三區)區域排水天然災害緊急搶修(險)工程",
       "org": "桃園市政府水務局",
@@ -2160,32 +2147,6 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標更正",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71198410.xml"
-    },
-    {
-      "id": "H115S11",
-      "name": "天母校區國際會議廳舞台整建工程",
-      "org": "臺北市立大學",
-      "county": "臺北市",
-      "category": "work",
-      "budget": 11952064,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標更正",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71198993.xml"
-    },
-    {
-      "id": "1151219",
-      "name": "116年度臺西鄉移動式抽水機運輸操作委託勞務案（開口契約）",
-      "org": "雲林縣臺西鄉公所",
-      "county": "雲林縣",
-      "category": "design",
-      "budget": 2600000,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標更正",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71203219.xml"
     },
     {
       "id": "115-B-003-03-006-102",
@@ -2201,6 +2162,19 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71199830.xml"
     },
     {
+      "id": "1151219",
+      "name": "116年度臺西鄉移動式抽水機運輸操作委託勞務案（開口契約）",
+      "org": "雲林縣臺西鄉公所",
+      "county": "雲林縣",
+      "category": "design",
+      "budget": 2600000,
+      "deadline": "116/01/04",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標",
+      "link": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzI3ODM"
+    },
+    {
       "id": "RC-115-0316-0005",
       "name": "銅鑼鄉新隆村(雙潭水池至玉麟橋)汰換管線工程",
       "org": "台灣自來水股份有限公司第三區管理處",
@@ -2212,6 +2186,19 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標更正",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71203598.xml"
+    },
+    {
+      "id": "115-ADE-51-6-001",
+      "name": "吳江村20鄰野溪治理工程",
+      "org": "農業部農村發展及水土保持署花蓮分署",
+      "county": "花蓮縣",
+      "category": "work",
+      "budget": 4688000,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標更正",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71198294.xml"
     },
     {
       "id": "KS115M038",
@@ -2227,17 +2214,17 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71203620.xml"
     },
     {
-      "id": "115-FR-54-4-010-97",
-      "name": "恆春鎮四溝里四溝路及德和里德和路旁農路改善工程",
-      "org": "農業部農村發展及水土保持署臺南分署",
-      "county": "臺南市",
+      "id": "H115S11",
+      "name": "天母校區國際會議廳舞台整建工程",
+      "org": "臺北市立大學",
+      "county": "臺北市",
       "category": "work",
-      "budget": 2347095,
+      "budget": 11952064,
       "deadline": "詳見公告",
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標更正",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71203622.xml"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71198993.xml"
     },
     {
       "id": "115B028-08",
@@ -2253,6 +2240,19 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71204185.xml"
     },
     {
+      "id": "115BX044",
+      "name": "「臺鐵都會區捷運化桃園段地下化建設計畫」CJ11標鳳鳴車站路段鐵路地下化工程",
+      "org": "交通部鐵道局",
+      "county": "桃園市",
+      "category": "design",
+      "budget": 15544623095,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標更正",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71204502.xml"
+    },
+    {
       "id": "B1151225",
       "name": "116年度鳥松區坔埔排水等二件清疏及維護工程（第一標）",
       "org": "高雄市政府水利局",
@@ -2266,17 +2266,17 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71205129.xml"
     },
     {
-      "id": "115BX044",
-      "name": "「臺鐵都會區捷運化桃園段地下化建設計畫」CJ11標鳳鳴車站路段鐵路地下化工程",
-      "org": "交通部鐵道局",
-      "county": "桃園市",
-      "category": "design",
-      "budget": 15544623095,
+      "id": "115-FR-54-4-010-97",
+      "name": "恆春鎮四溝里四溝路及德和里德和路旁農路改善工程",
+      "org": "農業部農村發展及水土保持署臺南分署",
+      "county": "臺南市",
+      "category": "work",
+      "budget": 2347095,
       "deadline": "詳見公告",
       "publish_date": "115/12/28",
       "transmissions": "第 01 次",
       "tender_way": "公開招標更正",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71204502.xml"
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71203622.xml"
     },
     {
       "id": "115AB066",
@@ -8363,19 +8363,6 @@ window.TENDERS_DATA = {
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261224&fn=TIQ-1-71207632.xml"
     },
     {
-      "id": "13432",
-      "name": "116年濫用藥毒物尿液檢體委外檢驗勞務採購案",
-      "org": "高雄市政府警察局刑事警察大隊",
-      "county": "高雄市",
-      "category": "work",
-      "budget": 14800000,
-      "deadline": "詳見公告",
-      "publish_date": "115/12/28",
-      "transmissions": "第 01 次",
-      "tender_way": "公開招標更正",
-      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71205189.xml"
-    },
-    {
       "id": "115-066-A",
       "name": "仁德區太子二街88巷至156巷側溝改善工程",
       "org": "臺南市仁德區公所",
@@ -8387,6 +8374,19 @@ window.TENDERS_DATA = {
       "transmissions": "第 01 次",
       "tender_way": "公開招標更正",
       "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71205319.xml"
+    },
+    {
+      "id": "13432",
+      "name": "116年濫用藥毒物尿液檢體委外檢驗勞務採購案",
+      "org": "高雄市政府警察局刑事警察大隊",
+      "county": "高雄市",
+      "category": "work",
+      "budget": 14800000,
+      "deadline": "詳見公告",
+      "publish_date": "115/12/28",
+      "transmissions": "第 01 次",
+      "tender_way": "公開招標更正",
+      "link": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-2-71205189.xml"
     },
     {
       "id": "115Q0303-1",
